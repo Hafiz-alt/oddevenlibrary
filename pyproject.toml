@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "oddoreven"
+version = "0.1.0"
+description = "A simple odd or even checker"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+  {name = "User", email = "user@example.com"},
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = [
+  "pytest",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/oddoreven"]
